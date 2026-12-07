@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+out-tsc/
+build/
+*.tsbuildinfo
+
+# Angular cache & tooling
+.angular/
+frontend/.angular/
+frontend/dist/
+frontend/out-tsc/
+
+# NestJS build
+backend/dist/
+
+# Environment variables (keep .env.example)
+.env
+.env.local
+.env.*.local
+backend/.env
+!*.env.example
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Coverage & test artifacts
+coverage/
+.nyc_output/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors & IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary & database dumps
+*.tmp
+*.bak
+*.sql.gz
+postgres_data/
